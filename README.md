@@ -1,5 +1,7 @@
 # RemedyRx - Healthcare Platform
 
+## LIVE PROJECT : https://nikhiltech17.github.io/RemedyRX/
+
 RemedyRx is an AI-powered healthcare platform that provides symptom checking, remedy suggestions, and comprehensive health management features.
 
 ## 🚀 Features
